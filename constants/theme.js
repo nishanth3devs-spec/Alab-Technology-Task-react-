@@ -1,0 +1,41 @@
+// ── Color Palette ─────────────────────────────────────────────────────────────
+// Mirrors the exact values used in the original Flutter app
+
+export const Colors = {
+  light: {
+    bg:                '#F7F4E9',
+    surface:           '#FFFFFF',
+    surfaceVariant:    '#F0EDE4',
+    primary:           '#982055',
+    primaryHover:      '#7a1a45',
+    primarySubtle:     'rgba(152, 32, 85, 0.08)',
+    onPrimary:         '#FFFFFF',
+    onSurface:         '#1E1E1E',
+    onSurfaceVariant:  '#5A5A5A',
+    border:            'rgba(30, 30, 30, 0.08)',
+    borderStrong:      'rgba(30, 30, 30, 0.14)',
+    shadow:            'rgba(0, 0, 0, 0.07)',
+    shadowMedium:      'rgba(0, 0, 0, 0.10)',
+    error:             '#D32F2F',
+    amber:             '#FFD54F',
+    delete:            '#EF5350',
+  },
+  dark: {
+    bg:                '#121212',
+    surface:           '#1E1E1E',
+    surfaceVariant:    '#2A2A2A',
+    primary:           '#C74980',
+    primaryHover:      '#d95c92',
+    primarySubtle:     'rgba(199, 73, 128, 0.10)',
+    onPrimary:         '#000000',
+    onSurface:         '#ECECEC',
+    onSurfaceVariant:  '#A0A0A0',
+    border:            'rgba(255, 255, 255, 0.07)',
+    borderStrong:      'rgba(255, 255, 255, 0.12)',
+    shadow:            'rgba(0, 0, 0, 0.35)',
+    shadowMedium:      'rgba(0, 0, 0, 0.45)',
+    error:             '#EF5350',
+    amber:             '#FFD54F',
+    delete:            '#EF5350',
+  },
+}
